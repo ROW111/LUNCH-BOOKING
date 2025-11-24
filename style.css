@@ -1,0 +1,5 @@
+body{ font-family: system-ui, Arial; padding: 24px; max-width:700px; margin:auto; }
+.slot{ display:flex; gap:12px; align-items:center; padding:10px; border:1px solid #ddd; margin-bottom:8px; border-radius:6px; }
+.slot-time{ width:150px; font-weight:600; }
+.slot-status{ flex:1; color:#333; }
+button{ padding:6px 10px; cursor:pointer; }
